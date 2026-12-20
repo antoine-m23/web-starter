@@ -1,0 +1,9 @@
+# web-starter (antoine-m23) local ignores
+.pytest_cache/
+.idea/
+.env.local
+tmp/
+*.bak
+node_modules/
+dist/
+.DS_Store
